@@ -1,9 +1,13 @@
 # API設計書
-- users.js　=> path:"/users"とする.
+- users.js　
 
-|mainpath|subpath|request【json】|responce【json】|処理内容|
-
+|mainpath|subpath|request|responce|処理内容|
 |:---:|:---:|:---:|:---:|:---:|
-
-|/users|/clientuseradd| {firstname:string, lastname:string,firstnamekana:string,lastnamelkana:string,age:number,sex:boolean,password:string} | {result:string(success or err),password,message} | 生徒側のアカウント登録を行う |
+|/users|/clientuseradd| json | json| 生徒側のアカウント登録を行う |
  
+- subject.js
+
+|mainpath|subpath|request|responce|処理内容|GetorPost|
+|:---:|:----:|:----:|:----:|:----:|:---:|
+|/subject|/findsubject?subjectid=""|query|json|subjectidと一致するデータを返す|Get|
+|/subject|/getallsubject|なし|json|登録されているすべての科目を返却する|Get|
