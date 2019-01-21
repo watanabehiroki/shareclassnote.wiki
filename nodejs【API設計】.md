@@ -3,7 +3,8 @@
 
 |mainpath|subpath|request|responce|処理内容|Get or Post|
 |:---:|:---:|:---:|:---:|:---:|:---:|
-|/users|/clientuseradd| json | json| 生徒側のアカウント登録を行う |Post|
+|/users|/clientuseradd| json | json| 生徒側のアカウント登録を行う |POST|
+|/users|/adminuseradd|json|json|管理者側のアカウント登録|POST|
  ---
 ### subject.js
 
@@ -13,3 +14,10 @@
 |/subject|/getallsubject|なし|json|登録されているすべての科目を返却する|Get|
 |/subject|/updatesubject|json|json|subjectidをもとに編集を行う|Post|
 ---
+### userlogin.js
+
+|mainpath|subpath|request|responce|処理内容|GetorPost|
+|:---:|:----:|:----:|:----:|:----:|:---:|
+|/login|/clientlogin|json|json|生徒側のログイン|POST|
+|/login|/adminlogin|json|json|管理者側のログイン|POST|
+----
