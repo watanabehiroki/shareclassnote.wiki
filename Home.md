@@ -9,3 +9,4 @@
 - サーバ側
    - express
    - mysqlmodule
+   - npm(forever)
