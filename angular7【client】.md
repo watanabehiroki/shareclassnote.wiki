@@ -20,6 +20,7 @@
 - sessionidとrefressionidをwebブラウザに搭載されているlocalStageを使い保存させる。
 #### local-Strage.service
 - function一覧
+
 |function名|変数|返却地|処理内容|その他|
 |:---:|:---:|:---:|:----:|:---:|
 |setsessionjson|sessionid|なし|sessionidだけを登録する||
