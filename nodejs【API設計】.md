@@ -21,3 +21,13 @@
 |/login|/clientlogin|json|json|生徒側のログイン|POST|
 |/login|/adminlogin|json|json|管理者側のログイン|POST|
 ----
+## ファイル構成
+-appapi
+  - config 
+     - sqlconfig.js => sql接続時の設定ファイル
+  - routes
+    - module
+      - random.js => npmのcryptoを利用し、ランダムな文字列＆数値を生成する
+      - uniquvalue.js => 一意なsessionidを生成するモジュールあり
+
+  
