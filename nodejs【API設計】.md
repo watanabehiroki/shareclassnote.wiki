@@ -21,6 +21,14 @@
 |/login|/clientlogin|json|json|生徒側のログイン|POST|
 |/login|/adminlogin|json|json|管理者側のログイン|POST|
 ----
+### group.js
+
+|mainpath|subpath|request|responce|処理内容|GetorPost|
+|:---:|:----:|:----:|:----:|:----:|:---:|
+|/group|/getpassphrase|query(sessionid,adminemail,groupname)|json|パスフレーズを返却する|GET|
+|/group|/addgroup|query(sessionid),json|json|グループ追加処理|POST|
+
+---
 ## ファイル構成
 -appapi
   - config 
