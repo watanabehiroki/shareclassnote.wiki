@@ -25,6 +25,7 @@
 
 |mainpath|subpath|request|responce|処理内容|GetorPost|
 |:---:|:----:|:----:|:----:|:----:|:---:|
+|/group|/getallgrouplist|query(sesionid)|json|管理者＆教員が登録したグループをすべて返却する|GET|
 |/group|/getpassphrase|query(sessionid,adminemail,groupname)|json|パスフレーズを返却する|GET|
 |/group|/addgroup|query(sessionid),json|json|グループ追加処理|POST|
 
