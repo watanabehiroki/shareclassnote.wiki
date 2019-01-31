@@ -4,7 +4,6 @@
 |mainpath|subpath|request|responce|処理内容|Get or Post|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |/users|/getallclient|なし|json|クライアント自身が登録しているデータを返却する|GET|
-
 |/users|/clientuseradd| json | json| 生徒側のアカウント登録を行う |POST|
 |/users|/adminuseradd|json|json|管理者側のアカウント登録|POST|
  ---
